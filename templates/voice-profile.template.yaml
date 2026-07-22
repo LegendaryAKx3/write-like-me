@@ -1,0 +1,68 @@
+# Voice profile template — copy to profiles/<name>/voice-profile.yaml and fill in.
+# Schema + confidence conventions: skills/write-like-me/references/voice-profile-schema.md
+# Keep this compact. Omit categories the samples don't support rather than inventing them.
+
+meta:
+  profile_id: default
+  generated_at:            # YYYY-MM-DD
+  sample_count: 0
+  overall_confidence:      # provisional | developing | solid
+  notes: >-
+    How provisional is this, given the sample count? Note any caveats here.
+
+# For each rule: value (short), confidence (provisional|observed|confirmed), evidence (sample ids).
+voice:
+  directness:
+    value:
+    confidence: provisional
+    evidence: []
+  formality:
+    value:
+    confidence: provisional
+    evidence: []
+  sentence_rhythm:
+    value:
+    confidence: provisional
+    evidence: []
+  paragraph_style:
+    value:
+    confidence: provisional
+    evidence: []
+  punctuation:
+    value:
+    confidence: provisional
+    evidence: []
+  vocabulary:
+    value:
+    confidence: provisional
+    evidence: []
+  formatting:
+    value:
+    confidence: provisional
+    evidence: []
+
+structure:
+  openings:
+    value:
+    confidence: provisional
+    evidence: []
+  transitions:
+    value:
+    confidence: provisional
+    evidence: []
+  endings:
+    value:
+    confidence: provisional
+    evidence: []
+
+anti_voice:
+  words_to_avoid: []
+  structures_to_avoid: []
+  tones_to_avoid: []
+  anti_example: >-
+    A sentence in a style this user would never write.
+
+generation:
+  preserve_irregularities: true
+  copy_distinctive_phrases: false
+  invent_personal_details: false

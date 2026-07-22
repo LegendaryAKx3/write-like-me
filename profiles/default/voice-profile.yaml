@@ -1,0 +1,11 @@
+# This profile is empty until you run `profile` mode. It mirrors
+# templates/voice-profile.template.yaml. Add samples to ./samples/, then ask the skill to build
+# your profile. See skills/write-like-me/references/voice-profile-schema.md.
+
+meta:
+  profile_id: default
+  generated_at:
+  sample_count: 0
+  overall_confidence:
+  notes: >-
+    Not built yet. Add writing samples to profiles/default/samples/ and run profile mode.

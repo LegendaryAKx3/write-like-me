@@ -1,0 +1,73 @@
+# WORKED EXAMPLE — the kind of voice-profile.yaml `profile` mode should produce from the four
+# tests/fixtures/samples/*. Not the live default profile; here to show expected shape + honesty.
+# Built from 4 short samples, so most rules are observed-at-best, several provisional.
+
+meta:
+  profile_id: default
+  generated_at: 2026-07-21
+  sample_count: 4
+  overall_confidence: developing
+  notes: >-
+    Four short work-related samples in one consistent voice. Rhythm and punctuation are
+    reasonably clear; treat everything as a tendency, not a rule. No calibration answers yet.
+
+voice:
+  directness:
+    value: "Leads with the point or the situation; no warm-up."
+    confidence: observed
+    evidence: [sample-01-status-update.md, sample-02-code-review.md, sample-03-email-to-manager.md, sample-04-short-note.md]
+  formality:
+    value: "Casual-professional; uses contractions; no slang, no exclamation marks."
+    confidence: observed
+    evidence: [sample-01-status-update.md, sample-03-email-to-manager.md]
+  sentence_rhythm:
+    value: "Short declaratives, with one longer clause-stacked sentence per paragraph to explain."
+    confidence: observed
+    evidence: [sample-01-status-update.md, sample-02-code-review.md, sample-04-short-note.md]
+  paragraph_style:
+    value: "Short paragraphs, 2–3 sentences each."
+    confidence: observed
+    evidence: [sample-01-status-update.md, sample-03-email-to-manager.md, sample-04-short-note.md]
+  punctuation:
+    value: "Em dash to introduce an explanation or aside; no exclamation marks; colons rare."
+    confidence: observed
+    evidence: [sample-01-status-update.md, sample-02-code-review.md, sample-03-email-to-manager.md]
+  vocabulary:
+    value: "Plain and concrete; dry understatement; avoids buzzwords entirely."
+    confidence: observed
+    evidence: [sample-02-code-review.md, sample-04-short-note.md]
+  formatting:
+    value: "No headings or bullets in short pieces; prose only."
+    confidence: observed
+    evidence: [sample-01-status-update.md, sample-03-email-to-manager.md, sample-04-short-note.md]
+
+structure:
+  openings:
+    value: "Opens on the concrete fact or a flat claim ('Shipped the auth fix', 'People treat caching like free speed')."
+    confidence: observed
+    evidence: [sample-01-status-update.md, sample-04-short-note.md]
+  transitions:
+    value: "Plain connectors — 'but', 'so', 'then'; never 'furthermore/moreover'."
+    confidence: provisional
+    evidence: [sample-02-code-review.md]
+  endings:
+    value: "Hard stop on the last real point, often a short imperative ('Measure first.', 'Rename them and I'll approve.'). No summary paragraph."
+    confidence: observed
+    evidence: [sample-02-code-review.md, sample-04-short-note.md]
+
+anti_voice:
+  words_to_avoid: [leverage, seamless, robust, elevate, "in today's", "it's important to note", "at the end of the day", "in conclusion"]
+  structures_to_avoid:
+    - "Rhetorical-question or 'imagine a world' openers"
+    - "Firstly/Secondly/Finally signposting"
+    - "Rule-of-three lists"
+    - "Tacked-on conclusion or 'that changes everything' kicker"
+  tones_to_avoid: [salesy, breathless, sycophantic]
+  anti_example: >-
+    "In today's fast-paced digital landscape, caching is a truly powerful tool that seamlessly
+    elevates your application to the next level." — never this.
+
+generation:
+  preserve_irregularities: true
+  copy_distinctive_phrases: false
+  invent_personal_details: false

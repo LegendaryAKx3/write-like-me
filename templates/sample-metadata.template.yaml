@@ -1,0 +1,21 @@
+# Optional per-sample metadata. Add as YAML front-matter at the TOP of a sample file:
+#
+#   ---
+#   type: email
+#   audience: teammate
+#   purpose: inform
+#   formality: casual-professional
+#   length: short
+#   representative: true      # user flagged this as "sounds most like me"
+#   ---
+#   <the actual writing sample below>
+#
+# All fields are optional — the skill infers them from the text when absent. Metadata just makes
+# sample selection faster and more accurate. See references/sample-selection.md.
+
+type:         # email | essay | thread | docs | resume | message | note | review | ...
+audience:     # self | teammate | manager | customer | public | academic | ...
+purpose:      # inform | persuade | explain | vent | announce | apologize | sell | ...
+formality:    # casual | casual-professional | formal
+length:       # one-liner | short | medium | long
+representative:  # true | false — is this one especially "you"?
